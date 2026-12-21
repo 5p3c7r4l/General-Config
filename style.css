@@ -790,13 +790,12 @@ label:focus {
 }
 
 #keyboard-state {
+    padding: 0 0px;
     border-top: #97e1ad 4px inset;
     border-bottom: #97e1ad 1px inset;
     margin-bottom: 2px;
-    color: #000000;
-    padding: 0 0px;
-    margin: 0 5px;
-    min-width: 16px;
+    min-width: 100px;
+
 }
 
 #keyboard-state > label {
@@ -864,6 +863,7 @@ label:focus {
 #idle_inhibitor,
 #scratchpad,
 #power-profiles-daemon,
+#keyboard-state,
 #mpd {
     margin-left: 0px;
     margin-right: 0px;
@@ -896,6 +896,7 @@ label:focus {
 #idle_inhibitor:hover,
 #scratchpad:hover,
 #power-profiles-daemon:hover,
+#keyboard-state:hover,
 #mpd:hover {
     margin-left: 0px;
     margin-right: 0px;
