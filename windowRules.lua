@@ -49,3 +49,18 @@ hl.window_rule({
 
   float = true,
 })
+
+hl.window_rule({
+  name        = "cursor-trail-overlay",
+  match       = { title = "^(CursorTrail)$" },
+
+  float       = true,
+  pin         = true,
+  border_size = 0,
+  no_shadow   = true,
+  no_blur     = true,
+  no_focus    = true,
+  no_anim     = true,
+  move        = "0 32",      -- Start 32px below a top Waybar
+  size        = "1920 1048", -- 1080 - 32px so it never overlaps Waybar
+})
